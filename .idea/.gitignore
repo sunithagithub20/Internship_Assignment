@@ -1,0 +1,12 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+/target
+/.idea
+/.vscode
+*.log
+*.class
+*.jar
+*.war
+*.iml
+.DS_Store
