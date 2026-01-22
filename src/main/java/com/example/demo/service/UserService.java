@@ -9,8 +9,8 @@ public interface UserService {
     List<User> getAllUsers();
     User updateUser(Long id, User user);
     void deleteUser(Long id);
+    User patchUser(Long id, User user);
 
-    // 👇 NEW (bulk delete)
     void deleteUsers(List<Long> ids);
 }
 

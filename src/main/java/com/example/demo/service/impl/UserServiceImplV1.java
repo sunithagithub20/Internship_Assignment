@@ -45,4 +45,9 @@ public class UserServiceImplV1 implements UserService {
     public void deleteUsers(List<Long> ids){
         repo.deleteAllById(ids);
     }
+    @Override
+public User patchUser(Long id, User user) {
+    throw new UnsupportedOperationException("PATCH not supported in V1");
+}
+
 }
